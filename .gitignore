@@ -1,0 +1,26 @@
+# Dependency directories
+node_modules/
+/target/
+/build/
+/deps/
+
+# Environment files
+.env
+.env.local
+.venv/
+config/*.secret.exs
+
+# Compiled files and build artifacts
+*.log
+*.tmp
+*.class
+*.o
+*.pyc
+erl_crash.dump
+
+# IDE and OS specific files
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+*~
